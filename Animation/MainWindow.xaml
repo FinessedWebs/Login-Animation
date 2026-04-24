@@ -1,0 +1,439 @@
+﻿<Window x:Class="Animation.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Eye Tracking" Height="700" Width="500"
+        MouseMove="Window_MouseMove">
+
+    <Grid Background="LightGray">
+
+        <Canvas x:Name="MainCanvas">
+
+            <!-- DEFAULT IMAGE -->
+            <Image x:Name="CityBuddiesImage"
+       Source="/Assets/city_buddies.png"
+       Width="790"
+       Canvas.Left="0"
+       Canvas.Top="0"/>
+
+           
+
+           
+
+            <!-- TYPING IMAGE -->
+            <Image x:Name="BuddiesTextFieldsImage"
+       Source="/Assets/buddies-textFields.png"
+       Width="790"
+       Canvas.Left="0"
+       Canvas.Top="0"
+       Visibility="Collapsed"/>
+
+            <!-- LEFT EYE SOCKET -->
+            <Image x:Name="LeftEyeSocket"
+                   Source="/Assets/eye_socket.png"
+                   Width="30" Height="30"
+                   Canvas.Left="370"
+                   Canvas.Top="570"/>
+
+            <!-- RIGHT EYE SOCKET -->
+            <Image x:Name="RightEyeSocket"
+                   Source="/Assets/eye_socket.png"
+                   Width="30" Height="30"
+                   Canvas.Left="420"
+                   Canvas.Top="570"/>
+
+            <!-- LEFT PUPIL -->
+            <Image x:Name="LeftPupil"
+                   Source="/Assets/blacky_pupil.png"
+                   Canvas.Left="370"
+                    Canvas.Top="570"
+                   Width="15" Height="15"/>
+
+            <!-- RIGHT PUPIL -->
+            <Image x:Name="RightPupil"
+                   Source="/Assets/blacky_pupil.png"
+                    Canvas.Left="420"
+                    Canvas.Top="570"
+                   Width="15" Height="15"/>
+
+            <!--============================ Blue's Eyes=============================-->
+
+            <!-- LEFT EYE SOCKET -->
+            <Image x:Name="BlueLeftEyeSocket"
+       Source="/Assets/eye_socket.png"
+       Width="20" Height="20"
+       Canvas.Left="240"
+       Canvas.Top="390"/>
+
+            <!-- RIGHT EYE SOCKET -->
+            <Image x:Name="BlueRightEyeSocket"
+       Source="/Assets/eye_socket.png"
+       Width="20" Height="20"
+       Canvas.Left="310"
+       Canvas.Top="390"/>
+
+
+
+            <!-- LEFT PUPIL -->
+            <Image x:Name="BlueLeftPupil"
+       Source="/Assets/blacky_pupil.png"
+       Canvas.Left="242"
+        Canvas.Top="390"
+       Width="8" Height="8"/>
+
+            <!-- RIGHT PUPIL -->
+            <Image x:Name="BlueRightPupil"
+       Source="/Assets/blacky_pupil.png"
+        Canvas.Left="312"
+        Canvas.Top="390"
+       Width="8" Height="8"/>
+
+            <!-- LEFT BLUE BLINK -->
+            <Image x:Name="BlueLeftBlink"
+Source="/Assets/blue-blink.png"
+Width="20" Height="20"
+Canvas.Left="240"
+Canvas.Top="390"
+Visibility="Collapsed"/>
+
+            <!-- RIGHT BLUE BLINK -->
+            <Image x:Name="BlueRightBlink"
+Source="/Assets/blue-blink.png"
+Width="20" Height="20"
+Canvas.Left="310"
+Canvas.Top="390"
+Visibility="Collapsed"/>
+
+
+
+
+            <!-- BLUE MOUTH Visibility="Collapsed"-->
+            <Image x:Name="BlueMouth"
+       Source="/Assets/blue-mouth.png"
+       Width="20" Height="10"
+       Canvas.Left="275"
+       Canvas.Top="430"/>
+
+            <!--=====================================Sunny==============================================-->
+
+            <!-- LEFT PUPIL -->
+            <Image x:Name="SunnyLeftPupil"
+            Source="/Assets/blacky_pupil.png"
+            Canvas.Left="142"
+             Canvas.Top="790"
+            Width="20" Height="20"/>
+
+            <!-- RIGHT PUPIL -->
+            <Image x:Name="SunnyRightPupil"
+            Source="/Assets/blacky_pupil.png"
+             Canvas.Left="212"
+             Canvas.Top="790"
+            Width="20" Height="20"/>
+
+            <!-- LEFT SUNNY BLINK -->
+            <Image x:Name="SunnyLeftBlink"
+               Source="/Assets/sunny-blink.png"
+               Width="20" Height="20"
+               Canvas.Left="142"
+               Canvas.Top="790"
+               Visibility="Collapsed"/>
+
+            <!-- RIGHT SUNNY BLINK -->
+            <Image x:Name="SunnyRightBlink"
+               Source="/Assets/sunny-blink.png"
+               Width="20" Height="20"
+               Canvas.Left="212"
+               Canvas.Top="790"
+               Visibility="Collapsed"/>
+
+            <!-- SUNNY MOUTH -->
+            <Image x:Name="SunnyMouth"
+       Source="/Assets/sunny-mouth1.png"
+       Width="30" Height="25"
+       Canvas.Left="170"
+       Canvas.Top="820"/>
+
+            <!--=====================================Orange==============================================-->
+
+            <!-- LEFT PUPIL -->
+            <Image x:Name="OrangeLeftPupil"
+                Source="/Assets/blacky_pupil.png"
+                Canvas.Left="470"
+                 Canvas.Top="650"
+                Width="15" Height="15"/>
+
+            <!-- RIGHT PUPIL -->
+            <Image x:Name="OrangeRightPupil"
+                Source="/Assets/blacky_pupil.png"
+                 Canvas.Left="550"
+                 Canvas.Top="650"
+                Width="15" Height="15"/>
+
+            <!-- ORANGE MOUTH -->
+            <Image x:Name="OrangeMouth"
+       Source="/Assets/orange-mouth.png"
+       Width="100" Height="20"
+       Canvas.Left="470"
+       Canvas.Top="690"/>
+
+
+            <!-- 🔥 LAST: FOCUS EYES (must be at bottom of Canvas) -->
+
+            <!-- SOCKETS FIRST -->
+            <Image x:Name="BlueFocusLeftEyeSocket"
+       Source="/Assets/bluefocus-socket.png"
+       Width="20" Height="20"
+       Canvas.Left="480"
+       Canvas.Top="385"
+       Visibility="Collapsed"
+       Panel.ZIndex="10"/>
+
+            <Image x:Name="BlueFocusRightEyeSocket"
+       Source="/Assets/bluefocus-socket.png"
+       Width="20" Height="20"
+       Canvas.Left="550"
+       Canvas.Top="385"
+       Visibility="Collapsed"
+       Panel.ZIndex="10"/>
+
+            <!-- PUPILS ON TOP -->
+            <Image x:Name="BlueFocusLeftEye"
+       Source="/Assets/bluefocus-pupil.png"
+       Width="8" Height="8"
+       Canvas.Left="492"
+       Canvas.Top="390"
+       Visibility="Collapsed"
+       Panel.ZIndex="11"/>
+
+            <Image x:Name="BlueFocusRightEye"
+       Source="/Assets/bluefocus-pupil.png"
+       Width="8" Height="8"
+       Canvas.Left="562"
+       Canvas.Top="390"
+       Visibility="Collapsed"
+       Panel.ZIndex="11"/>
+
+            <Image x:Name="SunnyFocusLeftEye"
+       Source="/Assets/sunnyfocus-pupil.png"
+       Width="20" Height="20"
+       Canvas.Left="332"
+       Canvas.Top="790"
+       Visibility="Collapsed"/>
+
+            <Image x:Name="SunnyFocusRightEye"
+       Source="/Assets/sunnyfocus-pupil.png"
+       Width="20" Height="20"
+       Canvas.Left="402"
+       Canvas.Top="790"
+       Visibility="Collapsed"/>
+
+            <Image x:Name="BlueFocusLeftBlink"
+       Source="/Assets/blue-blink2.png"
+       Width="20" Height="20"
+       Canvas.Left="480"
+       Canvas.Top="385"
+       Visibility="Collapsed"
+       Panel.ZIndex="12"/>
+
+            <Image x:Name="BlueFocusRightBlink"
+       Source="/Assets/blue-blink2.png"
+       Width="20" Height="20"
+       Canvas.Left="550"
+       Canvas.Top="385"
+       Visibility="Collapsed"
+       Panel.ZIndex="12"/>
+
+            <Image x:Name="SunnyFocusLeftBlink"
+       Source="/Assets/sunny-blink2.png"
+       Width="20" Height="20"
+       Canvas.Left="332"
+       Canvas.Top="790"
+       Visibility="Collapsed"
+       Panel.ZIndex="12"/>
+
+            <Image x:Name="SunnyFocusRightBlink"
+       Source="/Assets/sunny-blink2.png"
+       Width="20" Height="20"
+       Canvas.Left="402"
+       Canvas.Top="790"
+       Visibility="Collapsed"
+       Panel.ZIndex="12"/>
+
+        </Canvas>
+
+        <!-- ================= LOGIN FORM ================= -->
+        <Grid>
+
+            <!-- MAIN CARD -->
+            <Border x:Name="LoginCard"
+                Padding="24"
+            CornerRadius="20"
+            Background="White"
+            HorizontalAlignment="Right"
+            VerticalAlignment="Center"
+            Margin="0,0,200,0">
+
+                <StackPanel Width="340">
+
+                    <!-- LOGO -->
+
+
+
+                    <TextBlock Text="Login"
+                       FontSize="22"
+                       FontWeight="SemiBold"
+                       Foreground="#202124"
+                       Margin="0,0,0,20"
+                       HorizontalAlignment="Center"/>
+
+                    <!-- USERNAME -->
+                    <Grid Margin="0,10">
+
+                        <Border CornerRadius="10"
+                        Background="#E5E7EB"
+                        BorderBrush="#E0E0E0"
+                        BorderThickness="1">
+
+                            <TextBox x:Name="UsernameBox"
+                             Height="40"
+                             Padding="10"
+                             BorderThickness="0"
+                             Background="Transparent"
+                             TextChanged="UsernameBox_TextChanged"
+                             GotFocus="Input_GotFocus"
+                             LostFocus="Input_LostFocus"/>
+                        </Border>
+
+                        <TextBlock x:Name="UsernamePlaceholder"
+                           Text="Username"
+                           Foreground="#9CA3AF"
+                           Margin="12,0,0,0"
+                           VerticalAlignment="Center"
+                           IsHitTestVisible="False"/>
+                    </Grid>
+
+                    <TextBlock x:Name="UsernameError"
+                       Foreground="#D93025"
+                       FontSize="12"
+                       Margin="5,0,0,5"/>
+                    <!-- PASSWORD -->
+                    <Grid Margin="0,10">
+
+                        <Border CornerRadius="10"
+            Background="#E5E7EB"
+            BorderBrush="#E0E0E0"
+            BorderThickness="1">
+
+                            <Grid>
+
+                                <!-- Hidden password (default) -->
+                                <PasswordBox x:Name="PasswordBox"
+                                     Height="40"
+                                     Padding="10"
+                                     BorderThickness="0"
+                                     Background="Transparent"
+                                     PasswordChanged="PasswordBox_PasswordChanged"
+                                     GotFocus="Input_GotFocus"
+                                     LostFocus="Input_LostFocus"/>
+
+                                <!-- Visible password -->
+                                <TextBox x:Name="PasswordTextBox"
+                                     Height="40"
+                                     Padding="10"
+                                     BorderThickness="0"
+                                     Background="Transparent"
+                                     Visibility="Collapsed"
+                                     TextChanged="PasswordTextBox_TextChanged"
+                                     GotFocus="Input_GotFocus"
+                                     LostFocus="Input_LostFocus"/>
+
+                                <!-- Toggle button -->
+                                <Button x:Name="TogglePasswordButton"
+                    Width="40"
+                    HorizontalAlignment="Right"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    Click="TogglePassword_Click">
+
+                                    <TextBlock x:Name="ToggleIcon"
+                           Text="👁"
+                           FontSize="16"
+                           VerticalAlignment="Center"
+                           HorizontalAlignment="Center"/>
+                                </Button>
+
+                            </Grid>
+                        </Border>
+
+                        <!-- Placeholder -->
+                        <TextBlock x:Name="PasswordPlaceholder"
+               Text="Password"
+               Foreground="#9CA3AF"
+               Margin="12,0,0,0"
+               VerticalAlignment="Center"
+               IsHitTestVisible="False"/>
+
+                    </Grid>
+
+                    <TextBlock x:Name="PasswordError"
+                       Foreground="#D93025"
+                       FontSize="12"
+                       Margin="5,0,0,10"/>
+
+                    <!-- LOGIN BUTTON -->
+                    <Button x:Name="LoginButton"
+                    Height="44"
+                    BorderThickness="0"
+                    Cursor="Hand"
+                    Click="Login_Click"
+                    Background="Transparent">
+
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border CornerRadius="22">
+                                    <Border.Background>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                            <GradientStop Color="#01B1D8" Offset="0"/>
+                                            <GradientStop Color="#00758D" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </Border.Background>
+
+                                    <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Button.Template>
+
+                        <TextBlock Text="Login"
+                           Foreground="White"
+                           FontWeight="SemiBold"/>
+                    </Button>
+
+                </StackPanel>
+            </Border>
+
+            <!-- LOADING OVERLAY -->
+            <Grid x:Name="LoadingOverlay"
+          Background="#80000000"
+          Visibility="Collapsed">
+
+                <StackPanel HorizontalAlignment="Center"
+                    VerticalAlignment="Center">
+
+                    <ProgressBar Width="120"
+                         Height="6"
+                         IsIndeterminate="True"
+                         Foreground="#BFDA2E"/>
+
+                    <TextBlock Text="Signing in..."
+                       Foreground="White"
+                       Margin="0,10,0,0"
+                       HorizontalAlignment="Center"/>
+                </StackPanel>
+            </Grid>
+
+        </Grid>
+
+    </Grid>
+
+
+</Window>

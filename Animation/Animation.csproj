@@ -1,0 +1,78 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\blacky.png" />
+    <None Remove="Assets\blacky_pupil.png" />
+    <None Remove="Assets\blue-blink.png" />
+    <None Remove="Assets\blue-blink2.png" />
+    <None Remove="Assets\blue-mouth.png" />
+    <None Remove="Assets\bluefocus-pupil.png" />
+    <None Remove="Assets\bluefocus-socket.png" />
+    <None Remove="Assets\buddies-textFields.png" />
+    <None Remove="Assets\city_buddies.png" />
+    <None Remove="Assets\eye_socket.png" />
+    <None Remove="Assets\orange-mouth.png" />
+    <None Remove="Assets\sunny-blink.png" />
+    <None Remove="Assets\sunny-blink2.png" />
+    <None Remove="Assets\sunny-mouth.png" />
+    <None Remove="Assets\sunny-mouth1.png" />
+    <None Remove="Assets\sunnyfocus-pupil.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\blacky.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\blacky_pupil.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\blue-blink.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\blue-blink2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\blue-mouth.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\bluefocus-pupil.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\bluefocus-socket.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\buddies-textFields.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\city_buddies.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\eye_socket.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\orange-mouth.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\sunny-blink.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\sunny-blink2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\sunny-mouth1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\sunnyfocus-pupil.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+</Project>
